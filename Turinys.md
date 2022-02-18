@@ -1,11 +1,13 @@
 # 1 skyrius	
-1.1 Vartotojo paskyros tipai	
+1.1 Vartotojo paskyros tipai
+	
 1.2. Prisijungimas prie sistemos	
 # 2 Skyrius	
 2.1. Mokytojo paskyra	
+
 2.1.1. Mokytojo paskyros įrankių juosta	
-1.  Naujas	
-2. Pagalba	
+> > > 1.  Naujas	
+> > > 2. Pagalba	
 3.  Mano paskyra	
 3.1. Mano vadovaujama klasė	
 3.2. Man suteiktos prieigos	
